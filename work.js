@@ -24,8 +24,8 @@ const ingredients = [
   "Приправи",
 ];
 const ingredientsItem = ingredients.map((item) => {
-    return `<li>${item}</li>`
-})
+  return `<li>${item}</li>`;
+});
 console.log(ingredientsItem);
 
 // Завдання 3
@@ -42,9 +42,9 @@ const images = [
     url: "https://images.pexels.com/photos/219943/pexels-photo-219943.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260",
     alt: "Group of Horses Running",
   },
-];
+]
 
-const galleryEl = document.querySelector('#gallery');
+const galleryEl = document.querySelector("#gallery");
 
 const galleryMarkup = images
   .map(
@@ -53,14 +53,14 @@ const galleryMarkup = images
          <img src="${url}" alt="${alt}" class="gallery-img">
        </li>`
   )
-  .join('');
+  .join("");
 
 galleryEl.insertAdjacentHTML("beforeend", galleryMarkup);
 
 // Завдання 4
 let counterValue = 0;
 
-const valueEl = document.querySelector('#value');
+const valueEl = document.querySelector("#value");
 const incrementBtn = document.querySelector('[data-action="increment"]');
 const decrementBtn = document.querySelector('[data-action="decrement"]');
 
@@ -74,5 +74,5 @@ function decrement() {
   valueEl.textContent = counterValue;
 }
 
-incrementBtn.addEventListener('click', increment);
-decrementBtn.addEventListener('click', decrement);
+incrementBtn.addEventListener("click", increment);
+decrementBtn.addEventListener("click", decrement);
